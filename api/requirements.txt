@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+python-multipart
+pyjwt
+passlib
+
+
+bcrypt==3.2.2
